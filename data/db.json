@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "My First Post",
+      "datetime": "July 01, 2024 11:17:36 AM",
+      "body": "This is the body of my first post."
+    },
+    {
+      "id": "2",
+      "title": "Learning React",
+      "datetime": "July 02, 2024 12:30:00 PM",
+      "body": "React is a powerful library for building user interfaces."
+    },
+    {
+      "id": "3",
+      "title": "Advanced JavaScript",
+      "datetime": "December 06, 2025 12:59:43 PM",
+      "body": "async/await is crucial for modern JavaScript development. ahahahhahahaha\n"
+    },
+    {
+      "id": "31",
+      "title": "congrats you complete the react course full",
+      "datetime": "December 07, 2025 10:29:18 AM",
+      "body": "hope you all have a understanding the all topic\n"
+    }
+  ]
+}
